@@ -1,0 +1,3 @@
+-Calculadora básica em python;
+-Requer o python 3 para executar;
+-Execute o arquivo 'calculadora.py'.
